@@ -1,0 +1,65 @@
+/* Dark Mode Overrides */
+[data-theme="dark"] {
+  /* Swap Backgrounds */
+  --bg-main: var(--color-dark);
+  --bg-card: #0F172A;
+  --bg-glass: rgba(15, 23, 42, 0.7);
+  --border-glass: rgba(255, 255, 255, 0.05);
+
+  /* Swap Text Colors */
+  --text-main: #E2E8F0;
+  --text-muted: #94A3B8;
+
+  /* Heading Overrides */
+  --color-primary: #F8FAFC;
+}
+
+[data-theme="dark"] body {
+  background-color: var(--color-dark);
+  color: var(--text-main);
+}
+
+[data-theme="dark"] .card {
+  border-color: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .card:hover {
+  box-shadow: var(--shadow-glow);
+}
+
+[data-theme="dark"] .navbar.scrolled {
+  background: rgba(15, 23, 42, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .btn-outline {
+  color: #F8FAFC;
+  border-color: #F8FAFC;
+}
+
+[data-theme="dark"] .btn-outline:hover {
+  background: #F8FAFC;
+  color: var(--color-dark);
+}
+
+[data-theme="dark"] .nav-link {
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] .theme-toggle,
+[data-theme="dark"] .mobile-menu-btn {
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .nav-links.active {
+  background: #0F172A;
+}
+
+[data-theme="dark"] .move-to-top-btn.visible:hover {
+  color: var(--color-dark) !important;
+}

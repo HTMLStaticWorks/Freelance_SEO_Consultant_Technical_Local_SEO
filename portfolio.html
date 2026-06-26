@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of SEO RankCraft. See real results, search ranking improvements, and success stories.">
+    <title>SEO RankCraft | My Portfolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+
+    <style>
+        .portfolio-hero {
+            padding: 160px 0 80px 0;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            color: #fff;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .large-showcase {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        .showcase-content {
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .showcase-image {
+            background: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80') center/cover;
+            min-height: 400px;
+        }
+        
+        .ranking-list {
+            list-style: none;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .ranking-item {
+            display: grid;
+            grid-template-columns: 2.5fr 1fr 1.5fr 0.5fr;
+            align-items: center;
+            gap: 20px;
+            padding: 30px 20px;
+            background: transparent;
+            border-bottom: 1px solid rgba(150, 150, 150, 0.2);
+            transition: all var(--transition-fast);
+        }
+        .ranking-list .ranking-item:first-child {
+            border-top: 1px solid rgba(150, 150, 150, 0.2);
+        }
+        .ranking-item:hover {
+            background: rgba(150, 150, 150, 0.03);
+            padding-left: 25px;
+            padding-right: 15px;
+        }
+
+        @media (max-width: 1024px) {
+            .large-showcase {
+                grid-template-columns: 1fr;
+            }
+            .showcase-content {
+                padding: 40px 24px;
+            }
+        }
+        @media (max-width: 768px) {
+            .ranking-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home 1</a></li>
+                <li><a href="home-2.html" class="nav-link">Home 2</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Portfolio Hero -->
+    <section class="portfolio-hero animated-gradient">
+        <div class="container" style="position: relative; z-index: 2;">
+            <p class="subheading" style="color: #fff;" data-aos="fade-up">My Work</p>
+            <h1 style="font-size: 4rem; margin-bottom: 20px; color: #fff;" data-aos="fade-up" data-aos-delay="100">SEO Portfolio</h1>
+            <p style="font-size: 1.25rem; max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.8);" data-aos="fade-up" data-aos-delay="200">I let the data speak for itself. Explore how I've helped independent businesses scale their organic reach and revenue.</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Case Study Showcase (Not Cards) -->
+    <section style="background: var(--bg-main);">
+        <div class="container">
+            <div class="large-showcase" data-aos="fade-up">
+                <div class="showcase-content">
+                    <p class="subheading" style="color: var(--color-highlight);">Featured Success Story</p>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">E-commerce Store Recovers from Core Update</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 20px;">When a major Google Core Update hit, this niche e-commerce brand lost 60% of its traffic overnight. I stepped in, audited their entire architecture, cleaned up thin content, and resolved massive index bloat.</p>
+                    <div style="display: flex; gap: 30px; margin-bottom: 30px;">
+                        <div>
+                            <h4 style="font-size: 1.5rem; margin-bottom: 5px; color: var(--color-highlight);">+185%</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Traffic Recovery</p>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.5rem; margin-bottom: 5px; color: var(--color-highlight);">4 Months</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Timeframe</p>
+                        </div>
+                    </div>
+                    <a href="case-studies.html" class="btn btn-primary" style="align-self: flex-start;">Read Full Analysis <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="showcase-image"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: 4 Project Cards -->
+    <section style="background: var(--bg-card);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;" data-aos="fade-up">
+                <p class="subheading">Recent Wins</p>
+                <h2>Selected Projects</h2>
+            </div>
+            <div class="cards-grid-4">
+                <div class="card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="image-wrapper" style="height: 180px; margin: -32px -24px 24px -24px; border-radius: var(--radius-md) var(--radius-md) 0 0;">
+                        <img src="https://images.unsplash.com/photo-1661956602116-aa6865609028?auto=format&fit=crop&w=600&q=80" alt="Tech Startup SEO">
+                    </div>
+                    <h3>B2B Tech Startup</h3>
+                    <p>Scaled SaaS MRR by targeting high-intent middle-of-funnel keywords and creating technical comparison pages.</p>
+                    <a href="case-studies.html" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="image-wrapper" style="height: 180px; margin: -32px -24px 24px -24px; border-radius: var(--radius-md) var(--radius-md) 0 0;">
+                        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=600&q=80" alt="Local Healthcare Clinic">
+                    </div>
+                    <h3>Local Healthcare Clinic</h3>
+                    <p>Dominated the local map pack for 15+ highly competitive medical treatments in a major metropolitan area.</p>
+                    <a href="case-studies.html" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="image-wrapper" style="height: 180px; margin: -32px -24px 24px -24px; border-radius: var(--radius-md) var(--radius-md) 0 0;">
+                        <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=600&q=80" alt="Content Publisher">
+                    </div>
+                    <h3>Niche Publisher</h3>
+                    <p>Cleaned up site architecture and implemented strict schema markup to capture Google Discover traffic.</p>
+                    <a href="case-studies.html" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="image-wrapper" style="height: 180px; margin: -32px -24px 24px -24px; border-radius: var(--radius-md) var(--radius-md) 0 0;">
+                        <img src="https://images.unsplash.com/photo-1512413513110-141935e23da6?auto=format&fit=crop&w=600&q=80" alt="Real Estate Agency">
+                    </div>
+                    <h3>Real Estate Agency</h3>
+                    <p>Built hyper-local neighborhood guides that outranked Zillow for long-tail real estate queries.</p>
+                    <a href="case-studies.html" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: SEO Ranking Improvements (Not Cards) -->
+    <section style="background: var(--bg-main);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;" data-aos="fade-up">
+                <p class="subheading">Keyword Tracking</p>
+                <h2>Real Ranking Improvements</h2>
+            </div>
+            
+            <ul class="ranking-list">
+                <li class="ranking-item" data-aos="fade-up" data-aos-delay="0">
+                    <div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 5px;">"Best Emergency Plumber [City]"</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Local Service Business</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Before</p>
+                        <p style="font-size: 1.25rem; font-weight: 600;">Pos #45</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">After (3 Months)</p>
+                        <p style="font-size: 1.5rem; font-weight: 600; color: var(--color-highlight);">Pos #2</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <i class="fas fa-arrow-up" style="color: var(--color-highlight); font-size: 1.5rem;"></i>
+                    </div>
+                </li>
+                
+                <li class="ranking-item" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 5px;">"Enterprise Inventory Software"</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">B2B SaaS Provider</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Before</p>
+                        <p style="font-size: 1.25rem; font-weight: 600;">Not Ranked</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">After (6 Months)</p>
+                        <p style="font-size: 1.5rem; font-weight: 600; color: var(--color-highlight);">Pos #4</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <i class="fas fa-arrow-up" style="color: var(--color-highlight); font-size: 1.5rem;"></i>
+                    </div>
+                </li>
+
+                <li class="ranking-item" data-aos="fade-up" data-aos-delay="200">
+                    <div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 5px;">"How to Fix Core Web Vitals"</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Tech Blog</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Before</p>
+                        <p style="font-size: 1.25rem; font-weight: 600;">Pos #18</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">After (2 Months)</p>
+                        <p style="font-size: 1.5rem; font-weight: 600; color: var(--color-highlight);">Featured Snippet</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <i class="fas fa-star" style="color: #F59E0B; font-size: 1.5rem;"></i>
+                    </div>
+                </li>
+                
+                <li class="ranking-item" data-aos="fade-up" data-aos-delay="300">
+                    <div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 5px;">"Affordable SEO Consultant"</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">B2B Agency</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Before</p>
+                        <p style="font-size: 1.25rem; font-weight: 600;">Pos #85</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">After (4 Months)</p>
+                        <p style="font-size: 1.5rem; font-weight: 600; color: var(--color-highlight);">Pos #1</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <i class="fas fa-trophy" style="color: #F59E0B; font-size: 1.5rem;"></i>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 5: 3D Gallery Arsenal -->
+    <style>
+        .gallery-3d-container {
+            perspective: 1000px;
+            padding: 50px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        .gallery-3d-track {
+            display: flex;
+            gap: 20px;
+            transform-style: preserve-3d;
+            transform: rotateY(-15deg);
+            transition: transform 0.5s ease;
+        }
+        .gallery-3d-track:hover {
+            transform: rotateY(0deg);
+        }
+        .gallery-3d-item {
+            width: 250px;
+            height: 350px;
+            border-radius: var(--radius-md);
+            background-size: cover;
+            background-position: center;
+            box-shadow: -10px 10px 20px rgba(0,0,0,0.3);
+            transition: all 0.5s ease;
+            position: relative;
+        }
+        .gallery-3d-item::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(to top, rgba(15,23,42,0.8), transparent);
+            border-radius: var(--radius-md);
+        }
+        .gallery-3d-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            transition: all 0.5s ease;
+            transform-style: preserve-3d;
+            position: relative;
+        }
+        .gallery-3d-wrapper h4 {
+            text-align: center;
+            color: var(--text-main);
+            font-size: 1.1rem;
+            margin: 0;
+            transition: color 0.5s ease;
+            font-weight: 600;
+        }
+        .gallery-3d-wrapper:hover {
+            transform: translateZ(50px) scale(1.1);
+            z-index: 10;
+        }
+        .gallery-3d-wrapper:hover .gallery-3d-item {
+            box-shadow: 0 20px 40px rgba(14, 165, 233, 0.4);
+        }
+        .gallery-3d-wrapper:hover h4 {
+            color: var(--color-highlight);
+        }
+    </style>
+    <section style="background: var(--bg-card); overflow: hidden; padding-bottom: 80px;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 20px;" data-aos="fade-up">
+                <p class="subheading">Visual Arsenal</p>
+                <h2>Explore the Designs</h2>
+            </div>
+            <div class="gallery-3d-container" data-aos="zoom-in">
+                <div class="gallery-3d-track">
+                    <div class="gallery-3d-wrapper">
+                        <h4>Analytics Growth</h4>
+                        <div class="gallery-3d-item" style="background-image: url('assets/images/seo_dashboard_analytics_1782452536730.png');"></div>
+                    </div>
+                    <div class="gallery-3d-wrapper" style="transform: translateZ(20px);">
+                        <h4>Keyword Strategy</h4>
+                        <div class="gallery-3d-item" style="background-image: url('assets/images/seo_keyword_research_1782452548945.png');"></div>
+                    </div>
+                    <div class="gallery-3d-wrapper">
+                        <h4>Technical Audit</h4>
+                        <div class="gallery-3d-item" style="background-image: url('assets/images/seo_code_audit_1782452561194.png');"></div>
+                    </div>
+                    <div class="gallery-3d-wrapper" style="transform: translateZ(10px);">
+                        <h4>Local SEO Maps</h4>
+                        <div class="gallery-3d-item" style="background-image: url('assets/images/seo_local_map_1782452575431.png');"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Client Success CTA -->
+    <section class="animated-gradient" style="padding: 100px 0; text-align: center; color: #fff;">
+        <div class="container" data-aos="zoom-in">
+            <h2 style="color: #fff; font-size: 3rem; margin-bottom: 20px;">Want your business on this list?</h2>
+            <p style="font-size: 1.25rem; max-width: 600px; margin: 0 auto 40px auto; color: rgba(255,255,255,0.9);">My portfolio is growing, and I have room for a few select clients this quarter. Let's make your website my next success story.</p>
+            <a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--color-primary); font-size: 1.2rem; padding: 18px 40px;">Work With Me <i class="fas fa-briefcase"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+                    </a>
+                    <p class="footer-desc">I am an independent SEO consultant dedicated to helping businesses grow their online visibility and dominate search engine rankings through ethical, data-driven strategies.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">My Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Technical SEO</a></li>
+                        <li><a href="services.html">Local SEO</a></li>
+                        <li><a href="services.html">SEO Audits</a></li>
+                        <li><a href="services.html">Keyword Strategy</a></li>
+                        <li><a href="services.html">Link Building</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Subscribe</h4>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SEO RankCraft. All Rights Reserved. Designed for SEO Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <!-- Move to Top Button -->
+    <button id="moveToTopBtn" class="move-to-top-btn" aria-label="Move to top"><i class="fas fa-arrow-up"></i></button>
+</body>
+</html>

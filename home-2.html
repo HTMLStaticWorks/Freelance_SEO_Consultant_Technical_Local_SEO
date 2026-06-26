@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SEO RankCraft - Premium Freelance SEO Consultant. Technical SEO and Google Business Profile Optimization.">
+    <title>SEO RankCraft | Home 2</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+
+    <style>
+        /* Specific Styles for Home 2 to make it unique */
+        .video-hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            background: url('assets/images/home2-hero.png') center/cover no-repeat;
+        }
+        .video-hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(15, 23, 42, 0.85); /* Dark overlay */
+        }
+        .play-btn {
+            width: 80px; height: 80px;
+            background: var(--color-accent);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 30px;
+            cursor: pointer;
+            box-shadow: 0 0 0 15px rgba(14, 165, 233, 0.2);
+            animation: pulsePlay 2s infinite;
+            transition: all var(--transition-fast);
+        }
+        .play-btn:hover {
+            transform: scale(1.1);
+        }
+        @keyframes pulsePlay {
+            0% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.4); }
+            70% { box-shadow: 0 0 0 30px rgba(14, 165, 233, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0); }
+        }
+        
+        .journey-staggered {
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .journey-row {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+            border: 1px solid rgba(255,255,255,0.02);
+        }
+
+        .journey-row:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15), 0 0 20px rgba(14, 165, 233, 0.1);
+            border-color: rgba(14, 165, 233, 0.2);
+        }
+
+        .journey-row.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .journey-image-side {
+            width: 50%;
+            height: 400px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .journey-image-side img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+        }
+
+        .journey-row:hover .journey-image-side img {
+            transform: scale(1.08);
+        }
+
+        .journey-text-side {
+            width: 50%;
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .journey-text-side h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--color-accent);
+        }
+        
+        .journey-text-side p {
+            font-size: 1.15rem;
+            color: var(--color-text-light);
+            line-height: 1.8;
+        }
+
+        @media (max-width: 900px) {
+            .journey-row, .journey-row.reverse {
+                flex-direction: column;
+            }
+            .journey-image-side, .journey-text-side {
+                width: 100%;
+            }
+            .journey-image-side {
+                height: 300px;
+            }
+            .journey-text-side {
+                padding: 40px 30px;
+            }
+        }
+
+        .growth-bar-container {
+            height: 40px;
+            background: rgba(0,0,0,0.05);
+            border-radius: 20px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+        .growth-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            padding-left: 20px;
+            color: #fff;
+            font-weight: 600;
+            width: 0;
+            transition: width 1.5s ease-out;
+        }
+        /* 3D Radar Effect */
+        .radar-section-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .radar-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            perspective: 1200px;
+        }
+        .radar-base {
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(14, 165, 233, 0.15) 0%, rgba(15, 23, 42, 0) 70%);
+            border: 2px solid rgba(14, 165, 233, 0.4);
+            transform: rotateX(65deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 0 60px rgba(14, 165, 233, 0.2), inset 0 0 40px rgba(14, 165, 233, 0.2);
+            position: relative;
+        }
+        .radar-ring {
+            position: absolute;
+            top: 50%; left: 50%;
+            border-radius: 50%;
+            border: 1px solid rgba(14, 165, 233, 0.6);
+            animation: radarPulse 3s infinite linear;
+        }
+        .radar-ring:nth-child(1) { animation-delay: 0s; }
+        .radar-ring:nth-child(2) { animation-delay: 1s; }
+        .radar-ring:nth-child(3) { animation-delay: 2s; }
+        @keyframes radarPulse {
+            0% { transform: translate(-50%, -50%) scale(0.1); opacity: 1; }
+            100% { transform: translate(-50%, -50%) scale(1); opacity: 0; }
+        }
+        .radar-scanner {
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 160px; height: 160px;
+            background: conic-gradient(from 0deg, transparent 70%, rgba(14, 165, 233, 0.6) 100%);
+            border-radius: 100% 0 0 0;
+            transform-origin: bottom right;
+            animation: radarScan 4s linear infinite;
+        }
+        @keyframes radarScan {
+            0% { transform: translate(-100%, -100%) rotate(0deg); }
+            100% { transform: translate(-100%, -100%) rotate(360deg); }
+        }
+        .radar-pin {
+            position: absolute;
+            color: #fff;
+            transform-style: preserve-3d;
+            transform: rotateX(-65deg) translateY(-20px);
+            animation: pinBounce 2s ease-in-out infinite;
+            filter: drop-shadow(0 5px 10px rgba(14, 165, 233, 0.8));
+        }
+        .radar-pin i {
+            font-size: 2.5rem;
+            color: var(--color-accent);
+        }
+        @keyframes pinBounce {
+            0%, 100% { transform: rotateX(-65deg) translateY(-20px); }
+            50% { transform: rotateX(-65deg) translateY(-40px); }
+        }
+        .radar-pin-1 { top: 20%; left: 30%; animation-delay: 0s; }
+        .radar-pin-2 { top: 60%; left: 75%; animation-delay: 0.4s; }
+        .radar-pin-3 { top: 75%; left: 35%; animation-delay: 0.8s; }
+        
+        /* Non-Card Text List */
+        .local-list {
+            list-style: none;
+            padding: 0;
+        }
+        .local-list-item {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .local-list-icon {
+            font-size: 1.8rem;
+            color: var(--color-accent);
+            background: rgba(14, 165, 233, 0.1);
+            width: 70px; height: 70px;
+            display: flex; align-items: center; justify-content: center;
+            border-radius: 50%;
+            flex-shrink: 0;
+            transition: all 0.4s ease;
+        }
+        .local-list-item:hover .local-list-icon {
+            transform: scale(1.1) rotate(15deg);
+            background: var(--color-accent);
+            color: #fff;
+            box-shadow: 0 0 25px rgba(14, 165, 233, 0.4);
+        }
+        .local-list-text h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--color-primary);
+        }
+        .local-list-text p {
+            color: var(--text-muted);
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 900px) {
+            .radar-section-layout { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home 1</a></li>
+                <li><a href="home-2.html" class="nav-link active">Home 2</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Video Style Hero -->
+    <section class="video-hero">
+        <div class="container" style="position: relative; z-index: 2; max-width: 900px;" data-aos="zoom-in">
+            <div class="play-btn"><i class="fas fa-play" style="margin-left: 5px;"></i></div>
+            <h1 style="font-size: 4.5rem; margin-bottom: 20px; color: #fff;">Unleash Your Website's True Potential</h1>
+            <p style="font-size: 1.25rem; color: rgba(255,255,255,0.8); margin-bottom: 40px;">Watch how I transform struggling websites into lead-generating machines using advanced technical SEO and Google Maps optimization.</p>
+            <div style="display: flex; gap: 20px; justify-content: center;">
+                <a href="contact.html" class="btn btn-primary" style="font-size: 1.1rem;">Start Your SEO Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Interactive SEO Journey -->
+    <section style="background: var(--bg-main);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
+                <p class="subheading">The Path to Page 1</p>
+                <h2>My Interactive SEO Journey</h2>
+            </div>
+            <div class="journey-staggered">
+                <!-- Phase 1 -->
+                <div class="journey-row" data-aos="fade-up" data-aos-delay="0">
+                    <div class="journey-image-side">
+                        <img src="assets/images/phase1.png" alt="Deep Discovery">
+                    </div>
+                    <div class="journey-text-side">
+                        <h3>Phase 1: Deep Discovery</h3>
+                        <p>I leave no stone unturned. I analyze your log files, crawl your site like Googlebot, and map out a strategic keyword blueprint based on actual search intent, not just volume.</p>
+                    </div>
+                </div>
+                
+                <!-- Phase 2 -->
+                <div class="journey-row reverse" data-aos="fade-up" data-aos-delay="100">
+                    <div class="journey-image-side">
+                        <img src="assets/images/phase2.png" alt="Technical Overhaul">
+                    </div>
+                    <div class="journey-text-side">
+                        <h3>Phase 2: Technical Overhaul</h3>
+                        <p>Fixing the foundation. I resolve canonical errors, optimize Core Web Vitals to green, implement proper schema, and ensure your site architecture makes sense to search engines.</p>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="journey-row" data-aos="fade-up" data-aos-delay="200">
+                    <div class="journey-image-side">
+                        <img src="assets/images/phase3.png" alt="Authority Acceleration">
+                    </div>
+                    <div class="journey-text-side">
+                        <h3>Phase 3: Authority Acceleration</h3>
+                        <p>Building your digital footprint. I execute targeted outreach for high-DR backlinks, optimize local citations, and supercharge your Google Business Profile for the Map Pack.</p>
+                    </div>
+                </div>
+
+                <!-- Phase 4 -->
+                <div class="journey-row reverse" data-aos="fade-up" data-aos-delay="300">
+                    <div class="journey-image-side">
+                        <img src="assets/images/phase4.png" alt="Continuous Optimization">
+                    </div>
+                    <div class="journey-text-side">
+                        <h3>Phase 4: Continuous Optimization</h3>
+                        <p>I continuously monitor your rankings, analyze user behavior, and refine the SEO strategy to keep you ahead of Google algorithm updates and your competition.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: 4 Technical SEO Service Cards -->
+    <section style="background: var(--bg-card);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;" data-aos="fade-up">
+                <p class="subheading">Under The Hood</p>
+                <h2>Technical SEO Specialties</h2>
+            </div>
+            <div class="cards-grid-4">
+                <div class="card card-img-layout" data-aos="fade-up" data-aos-delay="0">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/core_web_vitals.png" alt="Core Web Vitals">
+                    </div>
+                    <div class="card-content">
+                        <h3>Core Web Vitals</h3>
+                        <p>I optimize LCP, FID, and CLS scores to ensure lightning-fast load times that Google loves and users demand.</p>
+                        <a href="services.html" class="btn-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card card-img-layout" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/schema_markup.png" alt="Schema Markup">
+                    </div>
+                    <div class="card-content">
+                        <h3>Schema Markup</h3>
+                        <p>Implementation of advanced JSON-LD structured data to win rich snippets and increase CTR.</p>
+                        <a href="services.html" class="btn-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card card-img-layout" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/crawl_budget.png" alt="Crawl Budget Optimization">
+                    </div>
+                    <div class="card-content">
+                        <h3>Crawl Budget Optimization</h3>
+                        <p>I clean up your site architecture and robots.txt so Google spends its time crawling your most important pages.</p>
+                        <a href="services.html" class="btn-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card card-img-layout" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/mobile_indexing.png" alt="Mobile-First Indexing">
+                    </div>
+                    <div class="card-content">
+                        <h3>Mobile-First Indexing</h3>
+                        <p>Ensuring absolute parity between your desktop and mobile sites for flawless indexing by Google's mobile bot.</p>
+                        <a href="services.html" class="btn-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Keyword Growth Visualization -->
+    <section style="background: var(--bg-main);">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+            <div data-aos="fade-right">
+                <p class="subheading">Keyword Domination</p>
+                <h2>Visualizing Organic Growth</h2>
+                <p style="margin-bottom: 30px;">See the tangible difference a targeted SEO strategy makes. I don't just focus on traffic; I focus on ranking for commercial intent keywords that drive revenue.</p>
+                
+                <div class="growth-bar-container">
+                    <div class="growth-bar" style="width: 20%;" data-final-width="95%">"Plumber near me" - Top 3</div>
+                </div>
+                <div class="growth-bar-container">
+                    <div class="growth-bar" style="width: 20%;" data-final-width="88%">"Emergency AC repair" - Page 1</div>
+                </div>
+                <div class="growth-bar-container">
+                    <div class="growth-bar" style="width: 20%;" data-final-width="75%">"Commercial roofing contractor" - Page 1</div>
+                </div>
+            </div>
+            <div class="image-wrapper" data-aos="fade-left">
+                <img src="assets/images/Visualizing Organic Growth.png" alt="SEO Analysis Dashboard" style="width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: 3D Local Dominance -->
+    <section style="background: var(--bg-main); overflow: hidden;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
+                <p class="subheading">Local Dominance</p>
+                <h2>The Local SEO Ecosystem</h2>
+            </div>
+            
+            <div class="radar-section-layout">
+                <!-- 3D Radar Animation -->
+                <div class="radar-container" data-aos="fade-right">
+                    <div class="radar-base">
+                        <div class="radar-scanner"></div>
+                        <div class="radar-ring"></div>
+                        <div class="radar-ring"></div>
+                        <div class="radar-ring"></div>
+                        
+                        <!-- 3D Floating Map Pins -->
+                        <div class="radar-pin radar-pin-1"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="radar-pin radar-pin-2" style="transform: scale(0.7) rotateX(-65deg);"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="radar-pin radar-pin-3" style="transform: scale(1.2) rotateX(-65deg);"><i class="fas fa-map-marker-alt"></i></div>
+                    </div>
+                </div>
+
+                <!-- Non-Card Content List -->
+                <div data-aos="fade-left">
+                    <ul class="local-list">
+                        <li class="local-list-item">
+                            <div class="local-list-icon"><i class="fas fa-store"></i></div>
+                            <div class="local-list-text">
+                                <h3>GBP Optimization</h3>
+                                <p>I supercharge your Google Business Profile with targeted categories, geo-tagged images, and continuous updates to secure the coveted Map Pack.</p>
+                            </div>
+                        </li>
+                        <li class="local-list-item">
+                            <div class="local-list-icon"><i class="fas fa-star"></i></div>
+                            <div class="local-list-text">
+                                <h3>Review Velocity</h3>
+                                <p>Implementing automated systems to consistently generate high-quality 5-star reviews, establishing unparalleled trust in your local market.</p>
+                            </div>
+                        </li>
+                        <li class="local-list-item">
+                            <div class="local-list-icon"><i class="fas fa-network-wired"></i></div>
+                            <div class="local-list-text">
+                                <h3>Citation Authority</h3>
+                                <p>Building perfect NAP consistency across hundreds of top-tier local directories and industry-specific aggregators.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Consultation CTA -->
+    <section class="animated-gradient" style="text-align: center; color: #fff;">
+        <div class="container" data-aos="fade-up">
+            <h2 style="color: #fff; font-size: 3rem; margin-bottom: 20px;">Stop Guessing. Start Ranking.</h2>
+            <p style="font-size: 1.25rem; max-width: 700px; margin: 0 auto 40px auto; color: rgba(255,255,255,0.9);">Book a 30-minute strategy call with me. We'll look at your site, your competitors, and map out exactly what you need to do to win.</p>
+            <a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--color-primary); font-size: 1.2rem; padding: 18px 40px;">Claim Your Strategy Call <i class="fas fa-phone-alt"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+                    </a>
+                    <p class="footer-desc">I am an independent SEO consultant dedicated to helping businesses grow their online visibility and dominate search engine rankings through ethical, data-driven strategies.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">My Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Technical SEO</a></li>
+                        <li><a href="services.html">Local SEO</a></li>
+                        <li><a href="services.html">SEO Audits</a></li>
+                        <li><a href="services.html">Keyword Strategy</a></li>
+                        <li><a href="services.html">Link Building</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Subscribe</h4>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SEO RankCraft. All Rights Reserved. Designed for SEO Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Trigger growth bars animation on scroll
+        document.addEventListener('DOMContentLoaded', () => {
+            const bars = document.querySelectorAll('.growth-bar');
+            if(bars.length > 0) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            bars.forEach(bar => {
+                                bar.style.width = bar.getAttribute('data-final-width');
+                            });
+                            observer.disconnect();
+                        }
+                    });
+                }, { threshold: 0.5 });
+                observer.observe(bars[0].parentElement);
+            }
+        });
+    </script>
+    <!-- Move to Top Button -->
+    <button id="moveToTopBtn" class="move-to-top-btn" aria-label="Move to top"><i class="fas fa-arrow-up"></i></button>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About SEO RankCraft. Learn about my journey as an independent SEO consultant and how I help businesses rank on Google.">
+    <title>SEO RankCraft | About Me</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+
+    <style>
+        .page-header {
+            padding: 220px 0 140px 0;
+            text-align: center;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        .timeline-container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            height: 100%;
+            width: 4px;
+            background: var(--color-accent);
+            border-radius: 2px;
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 60px;
+            margin-bottom: 40px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 12px;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: var(--color-main);
+            border: 4px solid var(--color-accent);
+            border-radius: 50%;
+            background-color: var(--bg-main);
+        }
+        .tool-icon {
+            font-size: 3rem;
+            color: var(--text-muted);
+            transition: all var(--transition-fast);
+        }
+        .tool-icon:hover {
+            color: var(--color-accent);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home 1</a></li>
+                <li><a href="home-2.html" class="nav-link">Home 2</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header animated-gradient">
+        <div class="container" style="position: relative; z-index: 2;">
+            <h1 style="font-size: 3.5rem; color: #fff;">About Me</h1>
+            <p style="font-size: 1.2rem; color: rgba(255,255,255,0.8);">The strategist behind your search rankings.</p>
+        </div>
+    </div>
+
+    <!-- Section 1: Personal Introduction -->
+    <section style="background: var(--bg-main);">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+            <div class="image-wrapper glass" data-aos="fade-right" style="padding: 15px;">
+                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80" alt="SEO Consultant Working" style="border-radius: var(--radius-sm);">
+            </div>
+            <div data-aos="fade-left">
+                <p class="subheading">Hello, I am</p>
+                <h2>Your Dedicated SEO Consultant</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 20px;">I don't run an agency. When you work with me, you work directly with an expert who has spent years dissecting Google's algorithm. No account managers, no junior staff—just pure, unadulterated SEO strategy.</p>
+                <p style="font-size: 1.1rem; margin-bottom: 30px;">My mission is simple: to help independent businesses and ambitious brands dominate their digital landscape through ethical, highly technical, and deeply localized SEO.</p>
+                <div style="display: flex; gap: 20px; align-items: center;">
+                    <a href="contact.html" class="btn btn-primary">Let's Connect</a>
+                    <div style="font-size: 1.5rem; color: var(--color-accent); display: flex; gap: 10px;">
+                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-twitter"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: My SEO Story Timeline -->
+    <section style="background: var(--bg-card);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
+                <p class="subheading">The Journey</p>
+                <h2>My SEO Story</h2>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-item" data-aos="fade-up">
+                    <h3 style="color: var(--color-accent); margin-bottom: 5px;">The Beginning (2018)</h3>
+                    <p>Started my career as an in-house SEO specialist, learning the ropes of technical audits, on-page optimization, and the importance of user intent.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3 style="color: var(--color-accent); margin-bottom: 5px;">Mastering Local SEO (2020)</h3>
+                    <p>Shifted focus heavily into Local SEO and Google Maps optimization, helping local plumbers, roofers, and clinics double their inbound leads.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <h3 style="color: var(--color-accent); margin-bottom: 5px;">Going Independent (2022)</h3>
+                    <p>Launched SEO RankCraft to provide personalized, high-level consulting directly to business owners without the bloated agency fees.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <h3 style="color: var(--color-accent); margin-bottom: 5px;">Scaling Success (Present)</h3>
+                    <p>Currently managing a select portfolio of high-growth clients, consistently delivering top 3 rankings for highly competitive commercial terms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: 4 Expertise Cards -->
+    <section style="background: var(--bg-main);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;" data-aos="fade-up">
+                <p class="subheading">What I Do Best</p>
+                <h2>Core Expertise</h2>
+            </div>
+            <div class="cards-grid-4">
+                <div class="card card-img-layout" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/about_tech.png" alt="Technical Auditing">
+                    </div>
+                    <div class="card-content">
+                        <h3>Technical Auditing</h3>
+                        <p>Uncovering deep architectural issues that prevent search engines from crawling and indexing your pages effectively.</p>
+                        <a href="services.html" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card card-img-layout" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/about_local.png" alt="Local Map Ranking">
+                    </div>
+                    <div class="card-content">
+                        <h3>Local Map Ranking</h3>
+                        <p>Specialized strategies to get your business into the highly coveted Google Local 3-Pack for your area.</p>
+                        <a href="services.html" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card card-img-layout" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/about_content.png" alt="Content Strategy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Content Strategy</h3>
+                        <p>Creating semantic content clusters that establish your topical authority and capture informational queries.</p>
+                        <a href="services.html" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card card-img-layout" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/about_data.png" alt="Data Analysis">
+                    </div>
+                    <div class="card-content">
+                        <h3>Data Analysis</h3>
+                        <p>Using Google Analytics 4 and Search Console data to refine strategies and maximize your ROI.</p>
+                        <a href="services.html" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Tools & Platforms (Not Cards) -->
+    <section style="background: var(--bg-card); border-top: 1px solid rgba(0,0,0,0.05); border-bottom: 1px solid rgba(0,0,0,0.05);">
+        <div class="container" style="text-align: center;">
+            <p class="subheading" data-aos="fade-up">My Arsenal</p>
+            <h2 data-aos="fade-up" style="margin-bottom: 50px;">Tools & Platforms I Use</h2>
+            <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 50px;" data-aos="fade-up" data-aos-delay="100">
+                <div class="tool-item" style="text-align: center; cursor: pointer;">
+                    <img src="assets/images/Search Console.png" alt="Search Console" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
+                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">Search Console</p>
+                </div>
+                
+                <div class="tool-item" style="text-align: center; cursor: pointer;">
+                    <img src="assets/images/GA4.png" alt="GA4" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
+                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">GA4</p>
+                </div>
+                
+                <div class="tool-item" style="text-align: center; cursor: pointer;">
+                    <img src="assets/images/Screaming Frog.png" alt="Screaming Frog" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
+                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">Screaming Frog</p>
+                </div>
+                
+                <div class="tool-item" style="text-align: center; cursor: pointer;">
+                    <img src="assets/images/Ahrefs.png" alt="Ahrefs" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
+                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">Ahrefs</p>
+                </div>
+                
+                <div class="tool-item" style="text-align: center; cursor: pointer;">
+                    <img src="assets/images/SEMrush.png" alt="SEMrush" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
+                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">SEMrush</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Work Philosophy -->
+    <section style="background: var(--bg-main);">
+        <div class="container">
+            <div class="glass" style="padding: 60px; border-radius: var(--radius-lg); text-align: center; position: relative;" data-aos="zoom-in">
+                <i class="fas fa-quote-left" style="font-size: 4rem; color: rgba(14, 165, 233, 0.1); position: absolute; top: 20px; left: 40px;"></i>
+                <h2 style="font-size: 2.5rem; margin-bottom: 20px;">My Work Philosophy</h2>
+                <p style="font-size: 1.25rem; max-width: 800px; margin: 0 auto 30px auto; font-style: italic; color: var(--text-main);">"SEO is not about tricking Google; it's about partnering with Google to provide the absolute best answer to the user's query. Transparency, data-driven decisions, and relentless technical perfection are the cornerstones of my practice."</p>
+                <div style="display: flex; align-items: center; justify-content: center; gap: 15px;">
+                    <div style="width: 50px; height: 5px; background: var(--color-accent);"></div>
+                    <p style="font-weight: 600; font-family: var(--font-heading); margin: 0;">Independent SEO Consultant</p>
+                    <div style="width: 50px; height: 5px; background: var(--color-accent);"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+                    </a>
+                    <p class="footer-desc">I am an independent SEO consultant dedicated to helping businesses grow their online visibility and dominate search engine rankings through ethical, data-driven strategies.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">My Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Technical SEO</a></li>
+                        <li><a href="services.html">Local SEO</a></li>
+                        <li><a href="services.html">SEO Audits</a></li>
+                        <li><a href="services.html">Keyword Strategy</a></li>
+                        <li><a href="services.html">Link Building</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Subscribe</h4>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SEO RankCraft. All Rights Reserved. Designed for SEO Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <!-- Move to Top Button -->
+    <button id="moveToTopBtn" class="move-to-top-btn" aria-label="Move to top"><i class="fas fa-arrow-up"></i></button>
+</body>
+</html>

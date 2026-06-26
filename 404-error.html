@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page not found.">
+    <title>SEO RankCraft | 404 Not Found</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+
+    <style>
+        .error-page-wrapper {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 120px 20px 80px 20px;
+            background: var(--bg-main);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .error-content {
+            position: relative;
+            z-index: 2;
+            max-width: 600px;
+            background: var(--bg-glass);
+            backdrop-filter: blur(20px);
+            padding: 60px 40px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-glass);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .error-code {
+            font-size: 8rem;
+            font-weight: 700;
+            line-height: 1;
+            margin-bottom: 20px;
+            font-family: var(--font-heading);
+            background: linear-gradient(135deg, var(--color-accent), var(--color-highlight));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glitch 2s infinite linear alternate-reverse;
+        }
+
+        @keyframes glitch {
+            0% { text-shadow: 2px 2px 0 rgba(14, 165, 233, 0.5), -2px -2px 0 rgba(34, 197, 94, 0.5); }
+            50% { text-shadow: -2px 2px 0 rgba(14, 165, 233, 0.5), 2px -2px 0 rgba(34, 197, 94, 0.5); }
+            100% { text-shadow: 2px -2px 0 rgba(14, 165, 233, 0.5), -2px 2px 0 rgba(34, 197, 94, 0.5); }
+        }
+
+        .error-message {
+            font-size: 1.5rem;
+            color: var(--text-main);
+            margin-bottom: 10px;
+        }
+        
+        .error-desc {
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+
+        .search-box {
+            display: flex;
+            margin-bottom: 30px;
+        }
+        
+        .search-box input {
+            flex-grow: 1;
+            padding: 15px 20px;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 30px 0 0 30px;
+            outline: none;
+            background: var(--bg-card);
+            color: var(--text-main);
+        }
+        
+        .search-box button {
+            padding: 15px 25px;
+            background: var(--color-primary);
+            color: #fff;
+            border: none;
+            border-radius: 0 30px 30px 0;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .search-box button:hover {
+            background: var(--color-accent);
+        }
+
+        .helpful-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .helpful-links a {
+            color: var(--color-accent);
+            font-weight: 500;
+            text-decoration: none;
+        }
+        
+        .helpful-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Animated Illustration / Background */
+        .illustration-bg {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 30rem;
+            color: rgba(14, 165, 233, 0.03);
+            z-index: 1;
+            animation: pulseBg 4s infinite;
+        }
+        
+        @keyframes pulseBg {
+            0% { transform: translate(-50%, -50%) scale(1); }
+            50% { transform: translate(-50%, -50%) scale(1.05); }
+            100% { transform: translate(-50%, -50%) scale(1); }
+        }
+
+        @media (max-width: 768px) {
+            .error-code { font-size: 5rem; }
+            .error-content { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home 1</a></li>
+                <li><a href="home-2.html" class="nav-link">Home 2</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 404 Content -->
+    <div class="error-page-wrapper">
+        <i class="fas fa-satellite-dish illustration-bg"></i>
+        
+        <div class="error-content">
+            <div class="error-code">404</div>
+            <h2 class="error-message">Oops! Page Not Found</h2>
+            <p class="error-desc">It looks like the page you are looking for has been moved, deleted, or never existed in the first place.</p>
+            
+            <form class="search-box" action="index.html">
+                <input type="text" placeholder="Search the site..." required>
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+            
+            <a href="index.html" class="btn btn-primary">Return to Homepage</a>
+            
+            <div class="helpful-links">
+                <span>Or check out:</span>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contact Me</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+                    </a>
+                    <p class="footer-desc">I am an independent SEO consultant dedicated to helping businesses grow their online visibility and dominate search engine rankings through ethical, data-driven strategies.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">My Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Technical SEO</a></li>
+                        <li><a href="services.html">Local SEO</a></li>
+                        <li><a href="services.html">SEO Audits</a></li>
+                        <li><a href="services.html">Keyword Strategy</a></li>
+                        <li><a href="services.html">Link Building</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Subscribe</h4>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SEO RankCraft. All Rights Reserved. Designed for SEO Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <!-- Move to Top Button -->
+    <button id="moveToTopBtn" class="move-to-top-btn" aria-label="Move to top"><i class="fas fa-arrow-up"></i></button>
+</body>
+</html>

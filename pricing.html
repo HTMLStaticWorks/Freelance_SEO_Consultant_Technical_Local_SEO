@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transparent SEO pricing and packages from SEO RankCraft. High ROI SEO strategies for serious businesses.">
+    <title>SEO RankCraft | Pricing</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+
+    <style>
+        .page-header {
+            padding: 180px 0 100px 0;
+            text-align: center;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            color: #fff;
+            position: relative;
+        }
+
+        .pricing-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 40px 30px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            transition: all var(--transition-normal);
+            border: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+        }
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--color-accent);
+        }
+        .pricing-card.popular {
+            border-color: var(--color-accent);
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(14, 165, 233, 0.15);
+        }
+        .pricing-card.popular:hover {
+            transform: scale(1.05) translateY(-5px);
+        }
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--color-accent);
+            color: #fff;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin: 20px 0;
+            font-family: var(--font-heading);
+        }
+        .price span {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+        .features-list {
+            list-style: none;
+            margin-bottom: 30px;
+            flex-grow: 1;
+        }
+        .features-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .features-list li i {
+            color: var(--color-highlight);
+        }
+
+        .deliverables-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .deliverable-item {
+            background: var(--bg-card);
+            padding: 20px;
+            border-radius: var(--radius-sm);
+            border-left: 4px solid var(--color-accent);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .faq-accordion {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid rgba(0,0,0,0.05);
+            border-radius: var(--radius-md);
+            margin-bottom: 15px;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+            transition: all var(--transition-fast);
+        }
+        .faq-item:hover {
+            box-shadow: var(--shadow-md);
+        }
+        .faq-item summary {
+            padding: 20px 25px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            cursor: pointer;
+            position: relative;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .faq-item summary::after {
+            content: '\f107';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: var(--color-accent);
+            transition: transform var(--transition-fast);
+        }
+        .faq-item[open] summary::after {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            padding: 0 25px 20px 25px;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .faq-card {
+            background: var(--bg-card);
+            padding: 30px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            height: 100%;
+        }
+
+        @media (max-width: 1024px) {
+            .pricing-card.popular { transform: none; }
+            .pricing-card.popular:hover { transform: translateY(-10px); }
+            .deliverables-list { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home 1</a></li>
+                <li><a href="home-2.html" class="nav-link">Home 2</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Pricing Hero -->
+    <div class="page-header animated-gradient">
+        <div class="container" style="position: relative; z-index: 2;">
+            <p class="subheading" style="color: #fff;"><i class="fas fa-tags"></i> Investment</p>
+            <h1 style="font-size: 3.5rem; color: #fff;">Transparent Pricing</h1>
+            <p style="font-size: 1.2rem; color: rgba(255,255,255,0.8); max-width: 700px; margin: 0 auto;">No hidden fees. No long-term lock-in contracts. Just pure ROI-driven SEO campaigns designed to scale your revenue.</p>
+        </div>
+    </div>
+
+    <!-- Section 2: 4 Pricing Cards -->
+    <section style="background: var(--bg-main);">
+        <div class="container">
+            <div class="cards-grid-4" style="margin-top: 20px;">
+                <!-- Starter -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="0">
+                    <h3 style="font-size: 1.5rem;">Starter</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Perfect for local businesses</p>
+                    <div class="price">$999<span>/mo</span></div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Initial Tech Audit</li>
+                        <li><i class="fas fa-check"></i> GBP Optimization</li>
+                        <li><i class="fas fa-check"></i> 10 Target Keywords</li>
+                        <li><i class="fas fa-check"></i> Basic Citation Building</li>
+                        <li><i class="fas fa-check"></i> Monthly Report</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline" style="width: 100%;">Select Plan</a>
+                </div>
+
+                <!-- Growth -->
+                <div class="pricing-card popular" data-aos="fade-up" data-aos-delay="100">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3 style="font-size: 1.5rem; color: var(--color-accent);">Growth</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">For expanding businesses</p>
+                    <div class="price">$1,999<span>/mo</span></div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Full Tech Audit & Fixes</li>
+                        <li><i class="fas fa-check"></i> 2x Blog Posts/mo</li>
+                        <li><i class="fas fa-check"></i> 25 Target Keywords</li>
+                        <li><i class="fas fa-check"></i> Advanced Link Building</li>
+                        <li><i class="fas fa-check"></i> Bi-weekly Strategy Call</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%;">Select Plan</a>
+                </div>
+
+                <!-- Professional -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+                    <h3 style="font-size: 1.5rem;">Professional</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">For established brands</p>
+                    <div class="price">$3,499<span>/mo</span></div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Enterprise Architecture</li>
+                        <li><i class="fas fa-check"></i> 4x Authority Articles/mo</li>
+                        <li><i class="fas fa-check"></i> 60 Target Keywords</li>
+                        <li><i class="fas fa-check"></i> Digital PR Placements</li>
+                        <li><i class="fas fa-check"></i> Custom Looker Studio Dash</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline" style="width: 100%;">Select Plan</a>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+                    <h3 style="font-size: 1.5rem;">Enterprise</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Custom large-scale SEO</p>
+                    <div class="price">Custom</div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Multi-lingual SEO</li>
+                        <li><i class="fas fa-check"></i> Programmatic SEO Setup</li>
+                        <li><i class="fas fa-check"></i> Unlimited Keywords Tracked</li>
+                        <li><i class="fas fa-check"></i> Dedicated Slack Channel</li>
+                        <li><i class="fas fa-check"></i> Weekly Consultations</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline" style="width: 100%;">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: SEO Audit Deliverables (Not Cards) -->
+    <section style="background: var(--bg-card); border-top: 1px solid rgba(0,0,0,0.05); border-bottom: 1px solid rgba(0,0,0,0.05);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;" data-aos="fade-up">
+                <p class="subheading">One-Off Service</p>
+                <h2>Comprehensive SEO Audit ($1,500)</h2>
+                <p style="max-width: 600px; margin: 10px auto 0 auto;">Not ready for a monthly retainer? My deep-dive audit provides you with a 50+ page actionable roadmap to fix your site's issues internally.</p>
+            </div>
+            
+            <div class="deliverables-list" data-aos="fade-up">
+                <div class="deliverable-item">
+                    <h4 style="font-size: 1.1rem; margin-bottom: 10px;"><i class="fas fa-search"></i> Technical Crawl Analysis</h4>
+                    <p style="font-size: 0.9rem; margin: 0; color: var(--text-muted);">Identification of 404s, redirect chains, canonical tags, and robots.txt issues blocking indexation.</p>
+                </div>
+                <div class="deliverable-item">
+                    <h4 style="font-size: 1.1rem; margin-bottom: 10px;"><i class="fas fa-tachometer-alt"></i> Core Web Vitals Report</h4>
+                    <p style="font-size: 0.9rem; margin: 0; color: var(--text-muted);">Page speed analysis including LCP, FID, and CLS with specific developer instructions to fix them.</p>
+                </div>
+                <div class="deliverable-item">
+                    <h4 style="font-size: 1.1rem; margin-bottom: 10px;"><i class="fas fa-pen-nib"></i> Content Gap Analysis</h4>
+                    <p style="font-size: 0.9rem; margin: 0; color: var(--text-muted);">Mapping keywords your competitors rank for that you don't, complete with search volume and intent.</p>
+                </div>
+                <div class="deliverable-item">
+                    <h4 style="font-size: 1.1rem; margin-bottom: 10px;"><i class="fas fa-link"></i> Backlink Toxicity Check</h4>
+                    <p style="font-size: 0.9rem; margin: 0; color: var(--text-muted);">Reviewing your anchor text distribution and compiling a disavow file for spammy links.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;" data-aos="zoom-in">
+                <a href="contact.html" class="btn btn-primary">Book an Audit</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: 4 FAQ Cards -->
+    <section style="background: var(--bg-main);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;" data-aos="fade-up">
+                <p class="subheading">Common Questions</p>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-accordion" data-aos="fade-up">
+                <details class="faq-item">
+                    <summary>When will I see results?</summary>
+                    <div class="faq-answer">SEO is a long-term play. While technical fixes can show results in weeks, meaningful traffic and revenue growth typically takes 3 to 6 months depending on competition.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Do you guarantee #1 rankings?</summary>
+                    <div class="faq-answer">No reputable SEO consultant will guarantee a #1 ranking. Google's algorithm changes constantly. I guarantee ethical practices, transparent reporting, and dedicated effort.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Are there lock-in contracts?</summary>
+                    <div class="faq-answer">No. I work on a month-to-month basis. My clients stay with me because they see a return on their investment, not because a piece of paper forces them to.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Do you write the content?</summary>
+                    <div class="faq-answer">Growth and Professional plans include SEO-optimized content creation by specialized writers. Starter plans focus on optimizing your existing content.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Consultation CTA -->
+    <section class="animated-gradient" style="padding: 100px 0; text-align: center; color: #fff;">
+        <div class="container" data-aos="zoom-in">
+            <h2 style="color: #fff; font-size: 3rem; margin-bottom: 20px;">Still unsure which plan fits?</h2>
+            <p style="font-size: 1.25rem; max-width: 600px; margin: 0 auto 40px auto; color: rgba(255,255,255,0.9);">Let's jump on a quick 15-minute discovery call. No sales pitch, just honest advice on what your website needs.</p>
+            <a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--color-primary); font-size: 1.2rem; padding: 18px 40px;">Schedule Discovery Call <i class="fas fa-calendar-alt"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
+                    </a>
+                    <p class="footer-desc">I am an independent SEO consultant dedicated to helping businesses grow their online visibility and dominate search engine rankings through ethical, data-driven strategies.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">My Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Technical SEO</a></li>
+                        <li><a href="services.html">Local SEO</a></li>
+                        <li><a href="services.html">SEO Audits</a></li>
+                        <li><a href="services.html">Keyword Strategy</a></li>
+                        <li><a href="services.html">Link Building</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Subscribe</h4>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SEO RankCraft. All Rights Reserved. Designed for SEO Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <!-- Move to Top Button -->
+    <button id="moveToTopBtn" class="move-to-top-btn" aria-label="Move to top"><i class="fas fa-arrow-up"></i></button>
+</body>
+</html>
