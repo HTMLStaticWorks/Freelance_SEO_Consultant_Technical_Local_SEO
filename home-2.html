@@ -1,12 +1,13 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="SEO RankCraft - Premium Freelance SEO Consultant. Technical SEO and Google Business Profile Optimization.">
+        <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <title>SEO RankCraft | Home 2</title>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     
     <link rel="stylesheet" href="assets/css/style.css">
@@ -153,7 +154,7 @@
             align-items: center;
             padding-left: 20px;
             color: #fff;
-            font-weight: 600;
+            font-weight: 500;
             width: 0;
             transition: width 1.5s ease-out;
         }
@@ -273,6 +274,42 @@
         @media (max-width: 900px) {
             .radar-section-layout { grid-template-columns: 1fr; }
         }
+
+        /* Mobile specific centering and one-by-one for all custom sections */
+        @media (max-width: 576px) {
+            /* Prevent horizontal overflow from huge hero text */
+            .video-hero h1 {
+                font-size: 2.2rem !important;
+            }
+            /* Prevent horizontal overflow from fixed-size radar */
+            .radar-base {
+                width: 260px !important;
+                height: 260px !important;
+            }
+            /* Scale down growth bar text to prevent white-space nowrap stretching */
+            .growth-bar {
+                font-size: 0.75rem !important;
+                padding: 0 10px !important;
+            }
+            .journey-text-side {
+                text-align: center;
+                align-items: center;
+                padding: 30px 20px;
+            }
+            
+            .local-list-item {
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+                gap: 15px;
+            }
+            
+            .local-list-text {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+        }
     </style>
 </head>
 <body>
@@ -292,10 +329,12 @@
                 <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
                 <li><a href="pricing.html" class="nav-link">Pricing</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="mobile-toggles" style="display: flex; gap: 16px; align-items: center; justify-content: center;">
+                    <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+                    <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
+                </li>
             </ul>
             <div class="nav-actions">
-                <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
                 <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
             </div>
         </div>
@@ -503,7 +542,7 @@
         <div class="container" data-aos="fade-up">
             <h2 style="color: #fff; font-size: 3rem; margin-bottom: 20px;">Stop Guessing. Start Ranking.</h2>
             <p style="font-size: 1.25rem; max-width: 700px; margin: 0 auto 40px auto; color: rgba(255,255,255,0.9);">Book a 30-minute strategy call with me. We'll look at your site, your competitors, and map out exactly what you need to do to win.</p>
-            <a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--color-primary); font-size: 1.2rem; padding: 18px 40px;">Claim Your Strategy Call <i class="fas fa-phone-alt"></i></a>
+            <a href="contact.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 18px 40px;">Claim Your Strategy Call <i class="fas fa-phone-alt"></i></a>
         </div>
     </section>
 
@@ -516,13 +555,12 @@
                         <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
                     </a>
                     <p class="footer-desc">I am an independent SEO consultant dedicated to helping businesses grow their online visibility and dominate search engine rankings through ethical, data-driven strategies.</p>
-                    <div class="social-links">
+                                        <div class="social-links">
                         <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
                     </div>
                 </div>
                 <div>
@@ -547,7 +585,7 @@
                 </div>
                 <div>
                     <h4 class="footer-title">Subscribe</h4>
-                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
                     <form class="newsletter-form">
                         <input type="email" placeholder="Email Address" required>
                         <button type="submit">Subscribe</button>
@@ -586,3 +624,9 @@
     <button id="moveToTopBtn" class="move-to-top-btn" aria-label="Move to top"><i class="fas fa-arrow-up"></i></button>
 </body>
 </html>
+
+
+
+
+
+

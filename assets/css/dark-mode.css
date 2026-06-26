@@ -63,3 +63,25 @@
 [data-theme="dark"] .move-to-top-btn.visible:hover {
   color: var(--color-dark) !important;
 }
+
+[data-theme="dark"] .btn-primary:hover {
+  background: var(--color-dark);
+  color: #fff;
+}
+
+[data-theme="dark"] .growth-bar {
+  color: var(--color-dark);
+}
+
+[data-theme="dark"] .roi-3d-section {
+  background: var(--color-dark);
+}
+
+[data-theme="dark"] img[src*="flaticon.com"] {
+  filter: invert(1);
+}
+
+[data-theme="dark"] .page-header,
+[data-theme="dark"] .portfolio-hero {
+  background: linear-gradient(-45deg, #0F172A, #1E293B, #0EA5E9, #020617) !important;
+}

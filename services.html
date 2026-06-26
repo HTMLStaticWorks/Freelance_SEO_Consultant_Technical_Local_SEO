@@ -1,12 +1,13 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="SEO Services by SEO RankCraft. Technical SEO, Local SEO, Keyword Strategy, and Link Building to grow your business.">
+        <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <title>SEO RankCraft | My Services</title>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     
     <link rel="stylesheet" href="assets/css/style.css">
@@ -69,7 +70,7 @@
         .timeline-content h3 {
             font-size: 1.25rem;
             margin-bottom: 8px;
-            font-weight: 700;
+            font-weight: 500;
         }
 
         .timeline-content p {
@@ -83,7 +84,7 @@
             background: rgba(14, 165, 233, 0.1);
             color: var(--color-accent);
             font-size: 0.75rem;
-            font-weight: 700;
+            font-weight: 500;
             padding: 4px 12px;
             border-radius: 20px;
             margin-bottom: 20px;
@@ -136,10 +137,12 @@
                 <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
                 <li><a href="pricing.html" class="nav-link">Pricing</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="mobile-toggles" style="display: flex; gap: 16px; align-items: center; justify-content: center;">
+                    <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+                    <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
+                </li>
             </ul>
             <div class="nav-actions">
-                <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
                 <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
             </div>
         </div>
@@ -345,7 +348,7 @@
             transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
             display: flex;
             padding: 30px;
-            font-size: 2.2rem; color: #ffffff; font-weight: 800; font-family: var(--font-heading);
+            font-size: 2.2rem; color: #ffffff; font-weight: 500; font-family: var(--font-heading);
             box-shadow: -20px 20px 40px rgba(0,0,0,0.3);
             text-shadow: 0 4px 10px rgba(0,0,0,0.5);
             backdrop-filter: blur(4px);
@@ -376,6 +379,21 @@
         .iso-layers:hover .iso-layer:nth-child(1) { transform: translateZ(120px) translate(-20px, -20px); box-shadow: -30px 30px 60px rgba(0,0,0,0.2); }
         .iso-layers:hover .iso-layer:nth-child(2) { transform: translateZ(60px) translate(-10px, -10px); box-shadow: -20px 20px 40px rgba(0,0,0,0.2); }
         .iso-layers:hover .iso-layer:nth-child(3) { transform: translateZ(0px); box-shadow: -10px 10px 20px rgba(0,0,0,0.2); }
+
+        @media (max-width: 576px) {
+            .iso-layers {
+                transform: rotateX(60deg) rotateZ(-45deg) scale(0.65);
+            }
+            .iso-layers:hover {
+                transform: rotateX(55deg) rotateZ(-40deg) translateZ(20px) scale(0.65);
+            }
+            .iso-container {
+                padding: 0 0 60px 0;
+            }
+            .page-header h1 {
+                font-size: 2.5rem !important;
+            }
+        }
     </style>
     <section style="background: var(--bg-card); overflow: hidden; border-top: 1px solid rgba(0,0,0,0.05);">
         <div class="container">
@@ -399,7 +417,7 @@
         <div class="container" data-aos="zoom-in">
             <h2 style="color: #fff; font-size: 3rem; margin-bottom: 20px;">Ready to grow your business?</h2>
             <p style="font-size: 1.25rem; max-width: 600px; margin: 0 auto 40px auto; color: rgba(255,255,255,0.9);">Stop leaving money on the table. Contact me today to discover how my tailored SEO services can transform your organic traffic.</p>
-            <a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--color-primary); font-size: 1.2rem; padding: 18px 40px;">Request a Quote <i class="fas fa-paper-plane"></i></a>
+            <a href="contact.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 18px 40px;">Request a Quote <i class="fas fa-paper-plane"></i></a>
         </div>
     </section>
 
@@ -412,13 +430,12 @@
                         <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
                     </a>
                     <p class="footer-desc">I am an independent SEO consultant dedicated to helping businesses grow their online visibility and dominate search engine rankings through ethical, data-driven strategies.</p>
-                    <div class="social-links">
+                                        <div class="social-links">
                         <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
                     </div>
                 </div>
                 <div>
@@ -443,7 +460,7 @@
                 </div>
                 <div>
                     <h4 class="footer-title">Subscribe</h4>
-                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
                     <form class="newsletter-form">
                         <input type="email" placeholder="Email Address" required>
                         <button type="submit">Subscribe</button>
@@ -462,3 +479,9 @@
     <button id="moveToTopBtn" class="move-to-top-btn" aria-label="Move to top"><i class="fas fa-arrow-up"></i></button>
 </body>
 </html>
+
+
+
+
+
+

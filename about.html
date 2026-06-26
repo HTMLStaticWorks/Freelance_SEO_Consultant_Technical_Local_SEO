@@ -1,12 +1,13 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="About SEO RankCraft. Learn about my journey as an independent SEO consultant and how I help businesses rank on Google.">
+        <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <title>SEO RankCraft | About Me</title>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     
     <link rel="stylesheet" href="assets/css/style.css">
@@ -81,10 +82,12 @@
                 <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
                 <li><a href="pricing.html" class="nav-link">Pricing</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="mobile-toggles" style="display: flex; gap: 16px; align-items: center; justify-content: center;">
+                    <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+                    <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
+                </li>
             </ul>
             <div class="nav-actions">
-                <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="theme-toggle" title="Toggle RTL/LTR"><i class="fas fa-exchange-alt"></i></button>
                 <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
             </div>
         </div>
@@ -107,7 +110,7 @@
             <div data-aos="fade-left">
                 <p class="subheading">Hello, I am</p>
                 <h2>Your Dedicated SEO Consultant</h2>
-                <p style="font-size: 1.1rem; margin-bottom: 20px;">I don't run an agency. When you work with me, you work directly with an expert who has spent years dissecting Google's algorithm. No account managers, no junior staff—just pure, unadulterated SEO strategy.</p>
+                <p style="font-size: 1.1rem; margin-bottom: 20px;">I don't run an agency. When you work with me, you work directly with an expert who has spent years dissecting Google's algorithm. No account managers, no junior staffâ€”just pure, unadulterated SEO strategy.</p>
                 <p style="font-size: 1.1rem; margin-bottom: 30px;">My mission is simple: to help independent businesses and ambitious brands dominate their digital landscape through ethical, highly technical, and deeply localized SEO.</p>
                 <div style="display: flex; gap: 20px; align-items: center;">
                     <a href="contact.html" class="btn btn-primary">Let's Connect</a>
@@ -208,27 +211,27 @@
             <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 50px;" data-aos="fade-up" data-aos-delay="100">
                 <div class="tool-item" style="text-align: center; cursor: pointer;">
                     <img src="assets/images/Search Console.png" alt="Search Console" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
-                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">Search Console</p>
+                    <p style="margin-top: 15px; font-weight: 500; font-size: 1.1rem; color: var(--color-primary);">Search Console</p>
                 </div>
                 
                 <div class="tool-item" style="text-align: center; cursor: pointer;">
                     <img src="assets/images/GA4.png" alt="GA4" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
-                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">GA4</p>
+                    <p style="margin-top: 15px; font-weight: 500; font-size: 1.1rem; color: var(--color-primary);">GA4</p>
                 </div>
                 
                 <div class="tool-item" style="text-align: center; cursor: pointer;">
                     <img src="assets/images/Screaming Frog.png" alt="Screaming Frog" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
-                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">Screaming Frog</p>
+                    <p style="margin-top: 15px; font-weight: 500; font-size: 1.1rem; color: var(--color-primary);">Screaming Frog</p>
                 </div>
                 
                 <div class="tool-item" style="text-align: center; cursor: pointer;">
                     <img src="assets/images/Ahrefs.png" alt="Ahrefs" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
-                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">Ahrefs</p>
+                    <p style="margin-top: 15px; font-weight: 500; font-size: 1.1rem; color: var(--color-primary);">Ahrefs</p>
                 </div>
                 
                 <div class="tool-item" style="text-align: center; cursor: pointer;">
                     <img src="assets/images/SEMrush.png" alt="SEMrush" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg-card); box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-10px) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(14, 165, 233, 0.4)'; this.style.borderColor='var(--color-accent)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)'; this.style.borderColor='var(--bg-card)';">
-                    <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem; color: var(--color-primary);">SEMrush</p>
+                    <p style="margin-top: 15px; font-weight: 500; font-size: 1.1rem; color: var(--color-primary);">SEMrush</p>
                 </div>
                 
             </div>
@@ -244,7 +247,7 @@
                 <p style="font-size: 1.25rem; max-width: 800px; margin: 0 auto 30px auto; font-style: italic; color: var(--text-main);">"SEO is not about tricking Google; it's about partnering with Google to provide the absolute best answer to the user's query. Transparency, data-driven decisions, and relentless technical perfection are the cornerstones of my practice."</p>
                 <div style="display: flex; align-items: center; justify-content: center; gap: 15px;">
                     <div style="width: 50px; height: 5px; background: var(--color-accent);"></div>
-                    <p style="font-weight: 600; font-family: var(--font-heading); margin: 0;">Independent SEO Consultant</p>
+                    <p style="font-weight: 500; font-family: var(--font-heading); margin: 0;">Independent SEO Consultant</p>
                     <div style="width: 50px; height: 5px; background: var(--color-accent);"></div>
                 </div>
             </div>
@@ -260,13 +263,12 @@
                         <i class="fas fa-rocket"></i> SEO<span>RankCraft</span>
                     </a>
                     <p class="footer-desc">I am an independent SEO consultant dedicated to helping businesses grow their online visibility and dominate search engine rankings through ethical, data-driven strategies.</p>
-                    <div class="social-links">
+                                        <div class="social-links">
                         <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
                     </div>
                 </div>
                 <div>
@@ -291,7 +293,7 @@
                 </div>
                 <div>
                     <h4 class="footer-title">Subscribe</h4>
-                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Get weekly SEO tips delivered to your inbox.</p>
                     <form class="newsletter-form">
                         <input type="email" placeholder="Email Address" required>
                         <button type="submit">Subscribe</button>
@@ -310,3 +312,7 @@
     <button id="moveToTopBtn" class="move-to-top-btn" aria-label="Move to top"><i class="fas fa-arrow-up"></i></button>
 </body>
 </html>
+
+
+
+
