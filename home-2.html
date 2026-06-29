@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -275,6 +275,14 @@
             .radar-section-layout { grid-template-columns: 1fr; }
         }
 
+        @media (max-width: 768px) {
+            .growth-bar {
+                white-space: nowrap !important;
+                font-size: 0.85rem !important;
+                padding: 0 15px !important;
+            }
+        }
+
         /* Mobile specific centering and one-by-one for all custom sections */
         @media (max-width: 576px) {
             /* Prevent horizontal overflow from huge hero text */
@@ -288,7 +296,7 @@
             }
             /* Scale down growth bar text to prevent white-space nowrap stretching */
             .growth-bar {
-                font-size: 0.75rem !important;
+                font-size: 0.7rem !important;
                 padding: 0 10px !important;
             }
             .journey-text-side {
@@ -474,7 +482,7 @@
                     <div class="growth-bar" style="width: 20%;" data-final-width="88%">"Emergency AC repair" - Page 1</div>
                 </div>
                 <div class="growth-bar-container">
-                    <div class="growth-bar" style="width: 20%;" data-final-width="75%">"Commercial roofing contractor" - Page 1</div>
+                    <div class="growth-bar" style="width: 20%;" data-final-width="100%">"Commercial roofing contractor" - Page 1</div>
                 </div>
             </div>
             <div class="image-wrapper" data-aos="fade-left">
@@ -542,7 +550,12 @@
         <div class="container" data-aos="fade-up">
             <h2 style="color: #fff; font-size: 3rem; margin-bottom: 20px;">Stop Guessing. Start Ranking.</h2>
             <p style="font-size: 1.25rem; max-width: 700px; margin: 0 auto 40px auto; color: rgba(255,255,255,0.9);">Book a 30-minute strategy call with me. We'll look at your site, your competitors, and map out exactly what you need to do to win.</p>
-            <a href="contact.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 18px 40px;">Claim Your Strategy Call <i class="fas fa-phone-alt"></i></a>
+            <a href="contact.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 18px 40px; display: inline-flex; align-items: center; gap: 10px; transition: all 0.3s ease; border-radius: 50px;">
+                Claim Your Strategy Call
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+            </a>
         </div>
     </section>
 

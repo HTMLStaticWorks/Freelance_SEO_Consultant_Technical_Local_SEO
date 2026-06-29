@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -101,21 +101,44 @@
         @media (max-width: 768px) {
             .modern-timeline-container {
                 flex-direction: column;
-                align-items: center;
-                gap: 50px;
+                align-items: flex-start;
+                gap: 45px;
+                padding-left: 20px;
+                padding-right: 20px;
+                width: max-content;
+                max-width: 100%;
+                margin: 0 auto;
             }
             .modern-timeline-container::before {
-                top: 0;
-                left: 50%;
+                top: 40px;
+                left: 45px;
                 right: auto;
                 width: 2px;
-                height: 100%;
-                transform: translateX(-50%);
+                height: calc(100% - 80px);
+                transform: none;
                 background: linear-gradient(180deg, transparent, var(--color-accent), transparent);
             }
             .timeline-step {
                 width: 100%;
-                max-width: 300px;
+                max-width: 100%;
+                padding-left: 75px;
+                text-align: left;
+                position: relative;
+            }
+            .timeline-image-icon {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 50px;
+                height: 50px;
+                margin: 0;
+                background: var(--bg-card);
+                border-radius: 50%;
+                padding: 10px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            }
+            .timeline-badge {
+                margin-bottom: 10px;
             }
         }
     </style>
