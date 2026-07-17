@@ -599,6 +599,20 @@ section {
   font-size: 0.9rem;
 }
 
+/* Hero Traffic Card Positioning */
+.hero-traffic-card {
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+}
+
+@media (max-width: 834px) {
+  .hero-traffic-card {
+    right: 10px;
+    bottom: -20px;
+  }
+}
+
 /* Responsive Breakpoints */
 /* Laptop (1440px) */
 @media (max-width: 1440px) {

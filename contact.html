@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -83,12 +83,7 @@
         }
         
         .map-container::after {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1200&q=80') center/cover;
-            opacity: 0.5;
-            z-index: 1;
+            content: none;
         }
         .map-overlay {
             position: relative;
@@ -211,7 +206,7 @@
             <div class="cards-grid-4">
                 <div class="card" style="text-align: center; align-items: center;" data-aos="zoom-in" data-aos-delay="0">
                     <div style="margin: 0 auto 20px auto; width: 64px; height: 64px; display: flex; justify-content: center; align-items: center;">
-                        <img src="https://cdn-icons-png.flaticon.com/512/542/542689.png" alt="Email Icon" style="width: 100%; height: auto; object-fit: contain;">
+                        <img src="https://api.iconify.design/bxs/envelope.svg?color=%230ea5e9" alt="Email Icon" style="width: 100%; height: auto; object-fit: contain;">
                     </div>
                     <h3>Email</h3>
                     <p style="margin-bottom: 0;">hello@seorankcraft.com</p>
@@ -219,7 +214,7 @@
                 </div>
                 <div class="card" style="text-align: center; align-items: center;" data-aos="zoom-in" data-aos-delay="100">
                     <div style="margin: 0 auto 20px auto; width: 64px; height: 64px; display: flex; justify-content: center; align-items: center;">
-                        <img src="https://cdn-icons-png.flaticon.com/512/552/552489.png" alt="Phone Icon" style="width: 100%; height: auto; object-fit: contain;">
+                        <img src="https://api.iconify.design/bxs/phone.svg?color=%230ea5e9" alt="Phone Icon" style="width: 100%; height: auto; object-fit: contain;">
                     </div>
                     <h3>Phone</h3>
                     <p style="margin-bottom: 0;">+1 (555) 123-4567</p>
@@ -227,7 +222,7 @@
                 </div>
                 <div class="card" style="text-align: center; align-items: center;" data-aos="zoom-in" data-aos-delay="200">
                     <div style="margin: 0 auto 20px auto; width: 64px; height: 64px; display: flex; justify-content: center; align-items: center;">
-                        <img src="https://cdn-icons-png.flaticon.com/512/4300/4300059.png" alt="Video Icon" style="width: 100%; height: auto; object-fit: contain;">
+                        <img src="https://api.iconify.design/bxs/video.svg?color=%230ea5e9" alt="Video Icon" style="width: 100%; height: auto; object-fit: contain;">
                     </div>
                     <h3>Zoom</h3>
                     <p style="margin-bottom: 0;">Book a Strategy Call</p>
@@ -235,7 +230,7 @@
                 </div>
                 <div class="card" style="text-align: center; align-items: center;" data-aos="zoom-in" data-aos-delay="300">
                     <div style="margin: 0 auto 20px auto; width: 64px; height: 64px; display: flex; justify-content: center; align-items: center;">
-                        <img src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Location Icon" style="width: 100%; height: auto; object-fit: contain;">
+                        <img src="https://api.iconify.design/bxs/map.svg?color=%230ea5e9" alt="Location Icon" style="width: 100%; height: auto; object-fit: contain;">
                     </div>
                     <h3>Location</h3>
                     <p style="margin-bottom: 0;">Remote / Global</p>
@@ -252,7 +247,8 @@
                 <h2 style="font-size: 2rem;">My Digital Basecamp</h2>
             </div>
             <div class="map-container">
-                <div class="map-overlay">
+                <iframe src="https://maps.google.com/maps?q=New%20York%20Metro%20Area&t=&z=10&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0; position: absolute; top: 0; left: 0; z-index: 0;" allowfullscreen="" loading="lazy"></iframe>
+                <div class="map-overlay" style="pointer-events: none;">
                     <i class="fas fa-map-pin"></i> New York Metro Area
                 </div>
             </div>
